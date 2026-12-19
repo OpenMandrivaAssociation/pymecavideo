@@ -3,7 +3,7 @@
 Name:		pymecavideo
 Summary:	Tracer les trajectoires décrites par un ou plusieurs points d'un objet
 Version:	5.4
-Release:	4
+Release:	5
 Source:		%{name}-%{version}.tar.gz
 
 URL:		https://outilsphysiques.tuxfamily.org/pmwiki.php/Oppl/Pymecavideo
